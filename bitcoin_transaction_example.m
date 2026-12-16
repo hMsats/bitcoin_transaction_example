@@ -17,7 +17,7 @@ clear all
 % THE WALLET BROADCASTS: (tx, Q, r, s)
 
 % AT THE MINER/NODE
-  txid = hash("sha256", tx); % Calculate hash like above
+  txid = hash("sha256", tx);   % Calculate hash like above
   z = mod(double(txid(1)), n); % reduce the hash like above
 
   [~, s_inv] = gcd(s, n);                    % s_inv corresponds to 1/s
